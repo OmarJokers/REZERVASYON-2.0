@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "REZERVASYON 2.0", "REZERVASYON 2.0\REZERVASYON 2.0.csproj", "{9575A3DF-B4F1-4552-B10F-76987A48C839}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "PyramidRezervasyon", "PyramidRezervasyon\PyramidRezervasyon.vdproj", "{15751D30-258F-0164-C2E7-8B27165A483B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9575A3DF-B4F1-4552-B10F-76987A48C839}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9575A3DF-B4F1-4552-B10F-76987A48C839}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9575A3DF-B4F1-4552-B10F-76987A48C839}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9575A3DF-B4F1-4552-B10F-76987A48C839}.Release|Any CPU.Build.0 = Release|Any CPU
+		{15751D30-258F-0164-C2E7-8B27165A483B}.Debug|Any CPU.ActiveCfg = Debug
+		{15751D30-258F-0164-C2E7-8B27165A483B}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9B946A5E-6B59-4D36-BD6A-6B864E1E8835}
+	EndGlobalSection
+EndGlobal
